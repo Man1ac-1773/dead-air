@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b0b0d; color: #e8e2d4; font: 18px/1.5 Georgia, serif; height: 100vh; overflow: hidden; }
+#stage { max-width: 760px; margin: 0 auto; padding: 80px 24px; text-align: center; }
+h1 { font-size: 44px; letter-spacing: 2px; margin: 0 0 16px; }
+.big { font-size: 72px; margin: 40px 0; }
+.dim { color: #8a8478; font-size: 15px; }
+button { background: #e8e2d4; color: #0b0b0d; border: 0; padding: 12px 28px; font: inherit; cursor: pointer; margin: 8px; }
+button.ghost { background: transparent; color: #e8e2d4; border: 1px solid #555; }
+.opts button { min-width: 140px; }
+#hud { position: fixed; right: 16px; bottom: 16px; width: 240px; text-align: right; }
+#cam { width: 240px; transform: scaleX(-1); border: 1px solid #333; opacity: .85; }
+#vitals { font: 13px monospace; color: #b9b19f; }
+.q-ok { color: #7c9b6a; } .q-bad { color: #c0634f; }
+.bar { height: 6px; background: #222; margin: 20px auto; width: 60%; }
+.bar > div { height: 100%; background: #e8e2d4; width: 0; transition: width .2s linear; }
+
+.line { font-size: 40px; margin: 24px 0; }
+.mode { font-size: 20px; padding: 6px 12px; display: inline-block; border: 1px solid #555; }
+.mode-normal { color: #b9b19f; } .mode-vent { color: #7c9b6a; } .mode-leak { color: #c9a24f; }
+.meter { height: 22px; background: #222; width: 60%; margin: 16px auto 4px; }
+.meter > div { height: 100%; width: 0; transition: width .05s linear; }

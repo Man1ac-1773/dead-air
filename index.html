@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; media-src 'self' blob: data:;">
+  <title>Dead Air</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="hud">
+    <video id="cam" autoplay playsinline muted></video>
+    <div id="vitals"><span id="v-q">no signal</span></div>
+  </div>
+  <main id="stage"></main>
+  <script src="./dist/renderer.bundle.js"></script>
+</body>
+</html>

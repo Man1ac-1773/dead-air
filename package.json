@@ -1,0 +1,20 @@
+{
+  "name": "dead-air",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A local studio tally light that compares Presage camera talking signals against saved recording tracks to catch silent voice tracks.",
+  "main": "main.js",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node dead-air/test.js",
+    "start": "npm run build && electron ."
+  },
+  "dependencies": {
+    "@smartspectra/node-sdk": "3.5.0"
+  },
+  "devDependencies": {
+    "electron": "43.8.1",
+    "esbuild": "^0.25.0"
+  }
+}
